@@ -1,6 +1,9 @@
 rootProject.name = "Atmos"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
 
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             mavenContent {
@@ -29,3 +32,10 @@ dependencyResolutionManagement {
 
 include(":androidApp")
 include(":shared")
+include(":core:presentation")
+include(":core:domain")
+include(":core:data")
+include(":core:designsystem")
+include(":feature:onboarding:presentation")
+include(":feature:onboarding:domain")
+include(":feature:onboarding:data")
