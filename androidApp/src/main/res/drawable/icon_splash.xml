@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+  <!-- Scales the logo to 85% and centers it inside the splash screen's visible circle -->
+  <group
+      android:pivotX="276.35"
+      android:pivotY="262.1"
+      android:scaleX="0.85"
+      android:scaleY="0.85"
+      android:translateX="-20.35"
+      android:translateY="-6.1">
+    <path
+        android:pathData="M168,242C168,184.56 214.56,138 272,138C316.24,138 354.04,165.63 369.11,204.55C345.27,210.5 323.6,224.22 306.84,244.49C291.77,262.72 270.48,272 246.5,272H172.64C169.62,262.55 168,252.46 168,242Z">
+      <aapt:attr name="android:fillColor">
+        <gradient
+            android:startX="160"
+            android:startY="112"
+            android:endX="352"
+            android:endY="300"
+            android:type="linear">
+          <item android:offset="0" android:color="#FF67E8F9"/>
+          <item android:offset="0.55" android:color="#FF38BDF8"/>
+          <item android:offset="1" android:color="#FF2563EB"/>
+        </gradient>
+      </aapt:attr>
+    </path>
+    <path
+        android:pathData="M123,254L233,254A11,11 0,0 1,244 265L244,265A11,11 0,0 1,233 276L123,276A11,11 0,0 1,112 265L112,265A11,11 0,0 1,123 254z">
+      <aapt:attr name="android:fillColor">
+        <gradient
+            android:startX="112"
+            android:startY="256"
+            android:endX="250"
+            android:endY="276"
+            android:type="linear">
+          <item android:offset="0" android:color="#FF38BDF8"/>
+          <item android:offset="1" android:color="#FF67E8F9"/>
+        </gradient>
+      </aapt:attr>
+    </path>
+    <path
+        android:pathData="M112,304C132.5,349.6 178.4,380 231.5,380C277.6,380 318.2,356.3 341.8,320.4C354.5,301.1 373.4,291.4 392.2,291.4C414.1,291.4 430.5,306.6 430.5,325.4C430.5,343.1 417.1,356.4 399.5,356.4C389.8,356.4 381.2,352.1 375.8,344.8C372.1,368.5 350.9,386.2 325.9,386.2C298.6,386.2 276.8,364.3 276.8,337C276.8,291.5 313.8,254.5 359.3,254.5C400.6,254.5 434.6,284.9 440.7,324.4C438.9,262.5 387.9,213.2 325.3,213.2C290.1,213.2 258.5,229.1 237.3,254.6C215.4,280.8 184.4,296 151.1,296H112V304Z">
+      <aapt:attr name="android:fillColor">
+        <gradient
+            android:startX="112"
+            android:startY="220"
+            android:endX="416"
+            android:endY="380"
+            android:type="linear">
+          <item android:offset="0" android:color="#FF2563EB"/>
+          <item android:offset="0.5" android:color="#FF38BDF8"/>
+          <item android:offset="1" android:color="#FF67E8F9"/>
+        </gradient>
+      </aapt:attr>
+    </path>
+  </group>
+</vector>
