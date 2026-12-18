@@ -18,11 +18,12 @@ import org.jetbrains.compose.resources.painterResource
 
 import atmos.shared.generated.resources.Res
 import atmos.shared.generated.resources.compose_multiplatform
+import com.atmos.core.designsystem.theme.AtmosTheme
 
 @Composable
 @Preview
 fun App() {
-    MaterialTheme {
+    AtmosTheme {
         var showContent by remember { mutableStateOf(false) }
         Column(
             modifier = Modifier
