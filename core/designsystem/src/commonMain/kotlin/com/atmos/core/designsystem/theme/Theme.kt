@@ -1,11 +1,24 @@
 package com.atmos.core.designsystem.theme
 
 
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.staticCompositionLocalOf
+
+
+
+val LocalExtendedColors = staticCompositionLocalOf { LightExtendedColors }
+
+val ColorScheme.extended: ExtendedColors
+    @ReadOnlyComposable
+    @Composable
+    get() = LocalExtendedColors.current
 
 val LightColorScheme = lightColorScheme(
     primary = Color(0xFF2563EB),
@@ -52,7 +65,7 @@ val LightColorScheme = lightColorScheme(
 )
 
 val DarkColorScheme = darkColorScheme(
-    primary = Color(0xFF60A5FA),
+    primary = Color(0xFF70A3F3),
     onPrimary = Color(0xFF00174B),
     primaryContainer = Color(0xFF002A78),
     onPrimaryContainer = Color(0xFFDBE1FF),
@@ -115,6 +128,16 @@ data class ExtendedColors(
     val textSecondary: Color,
     val textPlaceholder: Color,
     val textDisabled: Color,
+
+    val selectedContainer: Color,
+    val onSelectedContainer: Color,
+    val stepInactive: Color,
+
+    // Hero card gradient
+    val heroGradientStart: Color,
+    val heroGradientEnd: Color,
+    val heroOnSurface: Color,
+    val heroAccent: Color,
 )
 
 val LightExtendedColors = ExtendedColors(
@@ -128,13 +151,21 @@ val LightExtendedColors = ExtendedColors(
     success = Color(0xFF15803D),
     onSuccess = Color(0xFFFFFFFF),
     secondaryFill = Color(0xFFEEF2F7),
+    selectedContainer = Color(0xFFDCE1FC),
+    onSelectedContainer = Color(0xFF051648),
+    stepInactive = Color(0xFFCDD5E0),
 
     // Text variants
-    textPrimary = Color(0xFF101B2D),
-    textSecondary = Color(0xFF475569),
+    textPrimary = Color(0xFF121B2C),
+    textSecondary = Color(0xFF4A5567),
     textTertiary = Color(0xFF64748B),
     textPlaceholder = Color(0xFF64748B),
     textDisabled = Color(0xFF94A3B8),
+    // Hero card gradient
+    heroGradientStart = Color(0xFF101B2D),
+    heroGradientEnd = Color(0xFF17263D),
+    heroOnSurface = Color(0xFFFFFFFF),
+    heroAccent = Color(0xFFBAE6FD),
 )
 
 val DarkExtendedColors = ExtendedColors(
@@ -148,16 +179,25 @@ val DarkExtendedColors = ExtendedColors(
     success = Color(0xFF4ADE80),
     onSuccess = Color(0xFF052E16),
     secondaryFill = Color(0xFF172235),
+    selectedContainer = Color(0xFF0D2973),
+    onSelectedContainer = Color(0xFFDCE1FC),
+    stepInactive = Color(0xFF364153),
 
     // Text variants
-    textPrimary = Color(0xFFF1F5F9),
-    textSecondary = Color(0xFF94A3B8),
+    textPrimary = Color(0xFFF8FAFC),
+    textSecondary = Color(0xFF97A2B6),
     textTertiary = Color(0xFF64748B),
     textPlaceholder = Color(0xFF64748B),
     textDisabled = Color(0xFF475569),
+
+    // Hero card gradient
+    heroGradientStart = Color(0xFF101B2D),
+    heroGradientEnd = Color(0xFF17263D),
+    heroOnSurface = Color(0xFFFFFFFF),
+    heroAccent = Color(0xFFBAE6FD),
 )
 
-val LocalExtendedColors = staticCompositionLocalOf { LightExtendedColors }
+
 
 object AtmosWeatherColors {
     // Warning

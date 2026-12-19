@@ -19,10 +19,10 @@ class BuildKonfigConventionPlugin : Plugin<Project> {
             extensions.configure<BuildKonfigExtension> {
                 packageName=target.pathToPackageName()
                 defaultConfigs {
-                    val apiKey = gradleLocalProperties(rootDir, rootProject.providers)
-                        .getProperty("API_KEY")
-                        ?: throw IllegalStateException("Missing API_KEY property in local.properties")
-                    buildConfigField(FieldSpec.Type.STRING, "API_KEY", apiKey)
+                    val geoApifyKey = gradleLocalProperties(rootDir, rootProject.providers)
+                        .getProperty("GEOAPIFY_API_KEY")
+                        ?: throw IllegalStateException("Missing GEOAPIFY_API_KEY property in local.properties")
+                    buildConfigField(FieldSpec.Type.STRING, "GEOAPIFY_API_KEY", geoApifyKey)
                 }
             }
 

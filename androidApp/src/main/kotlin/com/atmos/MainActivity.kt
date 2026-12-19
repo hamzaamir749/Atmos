@@ -27,7 +27,7 @@ class MainActivity : ComponentActivity() {
         splashScreen.setKeepOnScreenCondition { keepSplash }
 
         lifecycleScope.launch {
-            delay(5_000.milliseconds)
+            delay(1_000.milliseconds)
             keepSplash = false
         }
 
